@@ -1,0 +1,41 @@
+body {
+    font-family: 'Outfit', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(212, 45%, 89%); 
+}
+
+main {
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 15px;
+    width: 320px;
+    height: 500px;
+    align-content: center;
+    justify-items: center;
+}
+
+.image > img {
+    border-radius: 10px;
+    height: 250px;
+    width: 250px;
+}
+
+.text {
+    text-align: center;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.text > h1 {
+    font-size: 22px;
+    color: hsl(218, 44%, 22%);
+    font-weight: 700;
+    font-family: outfit, sans-serif;
+}
+
+.text > p {
+    font-weight: 400;
+    color: hsl(216, 15%, 48%);
+}
